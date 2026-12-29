@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "includeFiles": "{data,analytics}/**",
+      "excludeFiles": "{generate_synthetic_loans.py,README.md,Dockerfile,**/__pycache__/**}",
+      "maxDuration": 60
+    }
+  }
+}
